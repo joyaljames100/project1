@@ -1,0 +1,38 @@
+{
+  "name": "healthy-habitat-monitoring",
+  "version": "1.0.0",
+  "description": "A comprehensive web application for monitoring and managing environmental habitats with real-time data collection, analysis, and alerting capabilities.",
+  "main": "index.js",
+  "scripts": {
+    "start": "./start.sh",
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && npm test && cd ../frontend && npm test",
+    "setup": "npm run install-all && echo 'Setup complete! Run npm start to begin.'"
+  },
+  "keywords": [
+    "habitat",
+    "monitoring",
+    "environment",
+    "sensors",
+    "real-time",
+    "analytics",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "Healthy Habitat Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/healthy-habitat-monitoring.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/healthy-habitat-monitoring/issues"
+  },
+  "homepage": "https://github.com/your-username/healthy-habitat-monitoring#readme"
+}
